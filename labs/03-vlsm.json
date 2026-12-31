@@ -1,0 +1,17 @@
+{
+  "titulo": "Laboratório 03 — Planejamento IPv4 com VLSM",
+  "bloco": "192.168.10.0/23",
+  "compacto": true,
+  "segmentos": [
+    {"nome":"Administração", "demanda":120, "cidr":"192.168.10.0/25", "gateway":"192.168.10.1"},
+    {"nome":"Engenharia", "demanda":60, "cidr":"192.168.10.128/26", "gateway":"192.168.10.129"},
+    {"nome":"Financeiro", "demanda":30, "cidr":"192.168.10.192/27", "gateway":"192.168.10.193"},
+    {"nome":"Recursos Humanos", "demanda":14, "cidr":"192.168.10.224/28", "gateway":"192.168.10.225"},
+    {"nome":"Servidores", "demanda":10, "cidr":"192.168.10.240/28", "gateway":"192.168.10.241"},
+    {"nome":"Gerenciamento", "demanda":6, "cidr":"192.168.11.0/29", "gateway":"192.168.11.1"},
+    {"nome":"R1–R2", "demanda":2, "cidr":"192.168.11.8/30", "gateway":"192.168.11.9", "extremo":"192.168.11.10"},
+    {"nome":"R1–R3", "demanda":2, "cidr":"192.168.11.12/30", "gateway":"192.168.11.13", "extremo":"192.168.11.14"},
+    {"nome":"Proposta descartada", "demanda":12, "cidr":"192.168.10.208/28", "fase":"proposta"},
+    {"nome":"Monitoramento", "demanda":12, "cidr":"192.168.11.16/28", "gateway":"192.168.11.17", "fase":"expansao"}
+  ]
+}

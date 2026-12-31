@@ -1,0 +1,47 @@
+# Configuração local com caminhos absolutos
+/.codex/config.toml
+/.codex/auth.json
+/.codex/sessions/
+/.codex/credentials.json
+/preparar_lab.py
+/preparar_lab.py:Zone.Identifier
+*:Zone.Identifier
+
+# Segredos, dados e histórico local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+credenciais/
+secrets/
+credentials.json
+hosts.yml
+auth.json
+token
+token.*
+tokens.*
+*.token
+.aws/
+
+# Temporários e instaladores
+*.tmp
+*.temp
+*.swp
+*~
+*.deb
+*.msi
+*.exe
+
+# Python, editores e relatórios
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.uv-cache/
+.vscode/
+.idea/
+resultados/
